@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zoe Abi Khalil — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Archivo:wdth,wght@100..125,600..900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: chic and quiet, a confident engineer with a classy personal style.
+   IDEA: an IE process sheet: each experience is a station on one routed flow line.
+   PICTURE: home hero draws her path as a material-flow route on grid paper; each page leads with its real artifact.
+   COLOUR and TYPE: espresso brown fields, cream paper, camel accent; Cormorant Garamond display + Jost.
+   LAYOUT: sticky nav of six pages, hash-routed; key figures up top, evidence, then reflection. */
+:root{color-scheme:dark;--bg:#22160f;--ink:#f4eadc;--mute:#c7b29b;--m:#ead2ad;--mf:#170e09;--on:#f4eadc;--t:#c9a273;--line:rgba(234,210,173,.16);--soft:#2c1d14;--grid:#ece3d4;--cream:#f3ebdf}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg) radial-gradient(1200px 600px at 85% -10%,rgba(201,162,115,.10),transparent 60%) no-repeat;color:var(--ink);font:300 17px/1.65 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,sans-serif;font-weight:600!important;letter-spacing:-.005em;line-height:1.05;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(38px,5.4vw,58px)}h2{font-size:clamp(30px,3.4vw,40px)}h3{font-size:24px}b,strong{font-weight:500}
+p{margin:0 0 1em;max-width:68ch}a{color:var(--t)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lede{font-size:19px;color:var(--mute)}.small{font-size:14px;color:var(--mute)}
+img{max-width:100%;display:block;border-radius:4px}
+::selection{background:#c9a273;color:#170e09}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:rgba(23,14,9,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);color:var(--on)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10px max(5vw,16px)}
+.brand{font:600 24px Archivo,sans-serif;color:var(--on);text-decoration:none;margin-right:auto}
+.nav{display:flex;flex-wrap:wrap;gap:2px}
+.nav a{color:var(--on);font-weight:400!important;letter-spacing:.02em;text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:600;font-size:15px;opacity:.82}
+.nav a:hover,.nav a:focus-visible{opacity:1;background:rgba(255,255,255,.12);outline:none}
+.nav a[aria-current=page]{opacity:1;background:none;color:var(--t);box-shadow:inset 0 -1px 0 var(--t);border-radius:0}
+@media(max-width:600px){.top{position:static}.nav a{padding:8px 9px;font-size:14px}}
+</style>
+<header class="top"><div class="wrap">
+<a class="brand" href="#home">Zoe Abi Khalil</a>
+<nav class="nav" aria-label="Pages">
+<a href="#home">Home</a><a href="#fyp">Final Year Project</a><a href="#internship">Internship</a><a href="#projects">Projects</a><a href="#highlights">Highlights</a><a href="#ahead">Looking Ahead</a>
+</nav></div></header>
+
+<main>
+<!-- ============ HOME ============ -->
+<style>
+.hero{background:transparent;color:var(--on)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .lede{color:#e6d8c3}.hero a{color:var(--on)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.tags li{border:1px solid rgba(232,214,190,.45);color:#e6d8c3;border-radius:99px;padding:4px 12px;font-size:14px}
+.route{background:var(--cream);box-shadow:0 30px 60px rgba(0,0,0,.35);border-radius:10px;padding:8px;aspect-ratio:1.25}
+.route svg{width:100%;height:100%;display:block}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.facts h3{color:var(--t);font:700 24px Archivo,sans-serif;margin-bottom:8px}
+.facts ul{margin:0;padding:0;list-style:none}.facts li{padding:6px 0;border-bottom:1px solid var(--line);font-size:15px;color:#e8dccb}.facts li:last-child{border:0}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.explore a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(160deg,#2f2016,#23170f);color:var(--ink);text-decoration:none;transition:border-color .2s,transform .2s}
+.explore a:hover,.explore a:focus-visible{border-color:var(--t);transform:translateY(-2px);outline:none}
+.explore b{font:600 24px/1.1 Archivo,sans-serif}.explore span{font-size:15px;color:var(--mute)}.explore .ex-k{font-size:13px;letter-spacing:.06em;color:var(--t)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section id="home" class="view">
+<div class="intro"><div class="intro-in">
+<div class="intro-txt">
+<p class="kick">Digital Portfolio · 2026</p>
+<h1 class="nm">Zoe Abi Khalil</h1>
+<p class="scr-major">Industrial Engineering</p>
+<dl class="idl">
+<div><dt>University</dt><dd>American University of Beirut</dd></div>
+<div><dt>Graduating</dt><dd>June 2027</dd></div>
+<div><dt>Based in</dt><dd>Beirut · Dubai</dd></div>
+</dl>
+<p class="intro-line">I turn messy data into decisions people act on, from Amazon's brand pipeline in Dubai to a skincare factory's supply chain.</p>
+<div class="files"><a href="#fyp">See my work</a><a href="files/Zoe-Abi-Khalil-CV.pdf" target="_blank">Download CV <span>PDF</span></a></div>
+</div>
+<figure class="intro-pic"><img src="img/zoe.jpg" alt="Portrait of Zoe Abi Khalil"></figure>
+</div></div>
+<div class="band hero blush"><div class="wrap">
+<div>
+<h2 class="big">About <span class="scr">me</span></h2>
+<p class="lede">I'm a final-year Industrial Engineering student at AUB. I like problems where the data is incomplete and the decision is real: which brands to bring in, how much to order, where a process loses time.</p>
+<div class="qf"><div><b>3.63</b><span>GPA · Dean's Honor List</span></div><div><b>3</b><span>Languages: EN, FR, AR</span></div><div><b>3</b><span>Internships and consulting roles</span></div></div>
+</div>
+
+</div></div>
+<div class="band" style="padding-top:clamp(40px,5vw,72px)"><div class="wrap"><h2>My <span class="scr">path</span></h2><p class="hint2" style="text-align:left;margin:-4px 0 26px">Six stops so far</p><ol class="cute"><li><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span><span class="py">2022</span><b>Oxford</b><small>Leadership program · 1st of 12 teams</small></li><li><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="py">2025</span><b>Sécurité Assurance</b><small>First internship · process mapping</small></li><li><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="3"/><circle cx="16" cy="10" r="2.5"/><path d="M3.5 19c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5M14 15.2c2.6-.5 5 .8 6 3.8"/></svg></span><span class="py">2025</span><b>180 Degrees</b><small>Consultant → Project Leader</small></li><li><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/><path d="M8 16.5c2.5 1.4 5.5 1.4 8 0" /></svg></span><span class="py">2026</span><b>Amazon Dubai</b><small>Retail Vendor Manager intern</small></li><li><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="4" rx="1.5"/><path d="M6 9a2 2 0 012-2h8a2 2 0 012 2v9a3 3 0 01-3 3H9a3 3 0 01-3-3z"/><path d="M9.5 13.5c1.5-1.5 3.5-1.5 5 0"/></svg></span><span class="py">2026–27</span><b>Baroody Group</b><small>FYP · team leader</small></li><li><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3.5 2.5 8.5 2.5 12 0v-5"/><path d="M22 9v6"/></svg></span><span class="py">2027</span><b>Graduation</b><small>BE Industrial Engineering</small></li></ol></div></div></div></div>
+<div class="band blush"><div class="wrap facts">
+<div><h3>Education</h3><ul><li><b>American University of Beirut</b>: BE in Industrial Engineering, 2023–2027 (expected). GPA 3.63/4.00, Dean's Honor List.</li><li><b>Collège Notre Dame de Nazareth</b>: French Baccalaureate, Mathematics, 17.57/20.</li></ul></div>
+<div><h3>Skills</h3><ul><li>SQL, Python, Excel modeling and dashboards, AWS QuickSight, Arena simulation, MS Project</li><li>Partner management, commercial analysis, process improvement, stakeholder reporting</li></ul></div>
+<div><h3>Languages and interests</h3><ul><li>English and French (fluent), Arabic (native)</li><li>Reading, astronomy, photography</li></ul></div>
+<div><h3>Contact</h3><ul><li>zoeeak@gmail.com</li><li><a href="https://www.linkedin.com/in/zoe-abi-khalil" target="_blank" rel="noopener">linkedin.com/in/zoe-abi-khalil</a></li><li><a href="files/Zoe-Abi-Khalil-CV.pdf" target="_blank">Download my CV (PDF)</a></li></ul></div>
+</div></div>
+<div class="band"><div class="wrap">
+<h2 style="text-align:center">Explore <span class="scr">more</span></h2>
+<div class="navtiles">
+<a href="#fyp" style="--img:url(img/obj3-sales.jpg)"><span>Final Year Project</span></a>
+<a href="#internship" class="sky"><span>My Experience</span></a>
+<a href="#projects" style="--img:url(img/inde504-flow.jpg)"><span>Projects</span></a>
+<a href="#highlights" style="--img:url(img/180dc-ceremony.jpg)"><span>Highlights</span></a>
+<a href="#ahead" style="--img:url(img/zoe.jpg)"><span>Looking Ahead</span></a>
+</div></div></div></div>
+</section>
+
+<!-- ============ shared page styles ============ -->
+<style>
+.phead{background:linear-gradient(180deg,#170e09,#22160f);border-bottom:1px solid var(--line);padding-top:clamp(44px,6vw,90px)!important}
+.phead h1{font-size:clamp(40px,5.6vw,64px);max-width:22ch}
+.kick{font-weight:400;letter-spacing:.06em;color:var(--t);margin-bottom:8px;font-size:15px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px 28px;margin:30px 0 0;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.meta div{padding:0}
+.meta dt{font:700 18px Archivo,sans-serif;color:var(--t)}.meta dd{margin:2px 0 0;font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:26px;margin-top:34px}
+.kpi{padding:6px 0 0 18px;border-left:1px solid var(--t);font-size:15px;color:var(--mute)}
+.kpi b{display:block;font:600 clamp(48px,6vw,64px)/1 Archivo,sans-serif;color:var(--m);margin-bottom:6px}
+.toc{position:sticky;top:64px;z-index:4;background:rgba(34,22,15,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.toc .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px max(5vw,16px)}
+.toc span{font-size:13px;letter-spacing:.06em;color:var(--mute);margin-right:6px}
+.toc button{font:300 14px Montserrat,sans-serif;color:var(--ink);background:none;border:1px solid var(--line);border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer}
+.toc button:hover,.toc button:focus-visible{border-color:var(--t);color:var(--t);outline:none}
+@media(max-width:600px){.toc{position:static}}
+.sec{padding-block:clamp(30px,4vw,52px);border-top:1px solid var(--line);scroll-margin-top:130px}
+.sec:first-child{border-top:0}
+.sh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.sh .no{font:700 26px Archivo,sans-serif;color:var(--t)}
+.sh h2{font-size:clamp(34px,4vw,48px)}
+.sh h2{margin:0}.sh .tag{font-size:13px;letter-spacing:.05em;color:var(--t);border:1px solid var(--t);border-radius:99px;padding:2px 10px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3.5vw,48px);align-items:start}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.car{display:grid;gap:22px;margin:0}
+.car>div{padding-left:0;position:relative}
+.car dt{font:700 24px/1 Archivo,sans-serif;color:var(--t);margin-bottom:6px;display:flex;align-items:center;gap:12px}.car dt::after{content:"";flex:1;height:1px;background:var(--line)}.car dd{margin:0;color:#e8dccb}
+figure{margin:0}figcaption{font:600 17px Archivo,sans-serif;color:var(--mute);margin-top:10px}
+.frame{background:var(--cream);border-radius:4px;padding:14px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.frame figcaption,.frame .small,.frame .leg{color:#6f5a48}
+.frame .bars .row{color:#2b1d16}
+.files{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.files a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border:1px solid var(--t);border-radius:99px;text-decoration:none;font-size:15px}
+.files a:hover,.files a:focus-visible{background:var(--t);color:#170e09;outline:none}
+.files a span{opacity:.75;font-size:13px}
+.reflect{background:#170e09;color:var(--on);border-block:1px solid var(--line)}
+.reflect h2{color:#f3e6d2}.reflect p{color:#e2d4bf;margin:0}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:8px}
+.rgrid>div{border-top:1px solid var(--t);padding:18px 4px 0}
+.rgrid h3{font:700 26px Archivo,sans-serif;color:#e6cfa8;margin-bottom:10px}
+.quote{border-left:2px solid var(--t);padding:4px 0 4px 22px;margin:28px 0 0;font:600 26px/1.35 Archivo,sans-serif;max-width:62ch}
+.quote cite{display:block;font:300 15px Montserrat,sans-serif;color:var(--mute);margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--mute)}
+.card{border:0;border-top:1px solid var(--t);border-radius:0;padding:20px 2px 6px;background:none}
+.card h3{margin-bottom:6px}.card p{margin:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tiles div{background:linear-gradient(160deg,#2f2016,#23170f);border:1px solid var(--line);border-radius:6px;padding:16px 18px;display:flex;flex-direction:column;gap:2px}
+.tiles b{font:600 22px/1.1 Archivo,sans-serif;color:var(--m)}.tiles i{font-style:normal;font-size:13px;color:var(--t);letter-spacing:.05em}.tiles span{font-size:14px;color:var(--mute)}
+@media(max-width:520px){.tiles{grid-template-columns:1fr}}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.tl li>b{font:700 34px/1 Archivo,sans-serif;color:var(--t)}.tl h3{margin-bottom:4px}.tl p{margin:0;color:var(--mute)}
+@media(max-width:600px){.tl li{grid-template-columns:1fr;gap:6px}}
+.next{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.next a{font:700 21px Archivo,sans-serif;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:500;color:var(--mute)}}
+</style>
+
+<!-- ============ interaction styles ============ -->
+<style>
+/* expandable cards */
+.acc{border:1px solid var(--line);border-radius:8px;background:linear-gradient(160deg,#2f2016,#23170f);margin-bottom:14px;transition:border-color .25s}
+.acc[open]{border-color:rgba(201,162,115,.55)}
+.acc>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:18px;align-items:center;padding:22px 24px;min-height:44px}
+.acc>summary::-webkit-details-marker{display:none}
+.acc>summary:focus-visible{outline:1px solid var(--t);outline-offset:-1px;border-radius:8px}
+.acc .no{font:700 30px/1 Archivo,sans-serif;color:var(--t)}
+.acc .ttl b{display:block;font:600 26px/1.1 Archivo,sans-serif;color:var(--ink)}
+.acc .ttl span{font-size:15px;color:var(--mute)}
+.acc .stat{font:600 30px/1 Archivo,sans-serif;color:var(--m);text-align:right;white-space:nowrap}
+.acc .stat small{display:block;font:300 12px Montserrat,sans-serif;color:var(--mute);letter-spacing:.04em;margin-top:4px}
+.acc .pl{width:34px;height:34px;border:1px solid var(--t);border-radius:50%;position:relative;flex:none}
+.acc .pl::before,.acc .pl::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1px;background:var(--t);transform:translate(-50%,-50%);transition:transform .3s}
+.acc .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.acc[open] .pl::after{transform:translate(-50%,-50%) rotate(0)}
+.acc-body{padding:4px 24px 26px;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media(max-width:640px){.acc>summary{grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;padding:18px}.acc .no{grid-column:1/-1;font-size:22px}.acc .stat{display:none}.acc-body{padding:0 18px 20px}}
+/* flip cards */
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.flip{perspective:1200px;background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer;min-height:230px}
+.flip-in{display:grid;height:100%;transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.flip.on .flip-in{transform:rotateY(180deg)}
+.face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:8px;padding:22px;display:flex;flex-direction:column;border:1px solid var(--line)}
+.front{background:linear-gradient(160deg,#33231a,#24170f);justify-content:space-between}
+.front .k{font:700 40px/1 Archivo,sans-serif;color:var(--t)}
+.front b{font:600 26px/1.1 Archivo,sans-serif;color:var(--ink)}
+.front .hint{font-size:13px;color:var(--mute);letter-spacing:.04em}
+.back{background:var(--cream);color:#2b1d16;transform:rotateY(180deg);gap:8px}
+.back b{font:600 21px/1.15 Archivo,sans-serif;color:#4a3022}.back p{margin:0;font-size:15px;line-height:1.55}
+.flip:focus-visible .face{outline:1px solid var(--t)}
+/* project tiles + modal */
+.ptiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.ptile{background:linear-gradient(160deg,#2f2016,#23170f);border:1px solid var(--line);border-radius:8px;padding:0;overflow:hidden;cursor:pointer;text-align:left;color:var(--ink);font:inherit;display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
+.ptile:hover,.ptile:focus-visible{transform:translateY(-4px);border-color:var(--t);outline:none}
+.ptile .ph{aspect-ratio:4/3;background:var(--cream);overflow:hidden;display:grid;place-items:center}
+.ptile .ph img{width:100%;height:100%;object-fit:cover;border-radius:0}
+.ptile .ph.fit img{object-fit:contain;padding:12px}
+.ptile .tx{padding:18px 20px 22px;display:flex;flex-direction:column;gap:4px}
+.ptile .k{font-size:13px;letter-spacing:.06em;color:var(--t)}
+.ptile b{font:600 25px/1.1 Archivo,sans-serif}
+.ptile span.d{font-size:15px;color:var(--mute)}
+.ptile .open{margin-top:10px;font:700 18px Archivo,sans-serif;color:var(--t)}
+.big421{color:#2b1d16;text-align:center;font:600 64px/1 Archivo,sans-serif}.big421 small{display:block;font:300 14px Montserrat,sans-serif;color:#6f5a48;margin-top:8px}
+.ov{position:fixed;inset:0;z-index:20;background:rgba(10,6,4,.72);backdrop-filter:blur(6px);display:flex;justify-content:center;align-items:flex-start;overflow-y:auto;padding:clamp(12px,4vw,48px) 12px}
+.ov[hidden]{display:none}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:10px;width:min(1080px,100%);padding:clamp(22px,4vw,48px);position:relative;animation:rise .4s cubic-bezier(.2,.7,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--t);background:none;color:var(--t);font-size:22px;cursor:pointer}
+.x:hover,.x:focus-visible{background:var(--t);color:#170e09;outline:none}
+.panel .meta{margin-top:16px}
+.lead2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.lead2{grid-template-columns:1fr}}
+.overview p{color:#e8dccb}
+.sub{font:700 22px Archivo,sans-serif;color:var(--t);margin:0 0 14px}
+</style>
+
+<!-- ============ FYP ============ -->
+<style>
+.fy-hero{background:radial-gradient(900px 600px at 80% 40%,#8a2a48 0%,#5c1028 45%,#2b0c16 100%);color:#fbeef0;padding:clamp(28px,4vw,48px) max(5vw,16px) clamp(40px,5vw,64px);overflow:hidden}
+.fy-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:24px;align-items:center}
+.fy-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;max-width:1180px;margin:0 auto 34px}
+.fy-top img{height:40px;width:auto;border-radius:0}
+.fy-top span{font:600 12px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f3c9d2}
+.fy-h{font:900 clamp(40px,5.6vw,76px)/.92 Archivo,sans-serif;font-stretch:120%;text-transform:uppercase;letter-spacing:-.02em;margin:0;color:#fbeef0}
+.fy-s{font-family:"Pinyon Script",cursive;font-size:clamp(30px,3.6vw,46px);color:#f3b6c3;margin:6px 0 16px}
+.fy-p{color:#f2d9de;max-width:52ch;margin:0 0 22px}
+.fy-k{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.fy-k div{border-left:1px solid #f3b6c3;padding-left:12px;font-size:13px;color:#f2d9de}
+.fy-k b{display:block;font:900 clamp(28px,3.2vw,40px)/1 Archivo,sans-serif;font-stretch:118%;color:#fff;margin-bottom:4px}
+.fy-tube{justify-self:center;position:relative;height:clamp(260px,34vw,420px)}
+.fy-tube img{height:100%;width:auto;transform:rotate(-24deg);filter:drop-shadow(0 40px 40px rgba(0,0,0,.45));border-radius:0;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:rotate(-21deg) translateY(-12px)}}
+.fy-partners{display:flex;align-items:center;gap:14px;margin-top:22px;font-size:13px;color:#f2d9de}
+.fy-partners .chip img{height:34px}
+@media(max-width:820px){.fy-in{grid-template-columns:1fr}.fy-tube{height:220px;order:-1}.fy-k{grid-template-columns:1fr 1fr}}
+.fy-light{background:#f8eef0;color:#2b141b}
+.fy-light h2{color:#2b141b}.fy-light .sub{color:#c2405f}.fy-light p{color:#5a3a44}
+.ven{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.ven svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.ven{grid-template-columns:1fr}}
+.ocards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.oc{position:relative;border:0;border-radius:22px;padding:24px 22px 22px;text-align:left;cursor:pointer;font:inherit;min-height:360px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.oc:hover,.oc:focus-visible{transform:translateY(-6px);box-shadow:0 24px 40px rgba(43,20,27,.18);outline:none}
+.oc .n{font:900 13px Montserrat,sans-serif;letter-spacing:.14em}
+.oc h3{font:900 24px/1.05 Archivo,sans-serif;font-stretch:115%;text-transform:uppercase;margin:8px 0 6px;max-width:11ch}
+.oc p{font-size:14px;margin:0;max-width:20ch}
+.oc .big{margin-top:auto;font:900 46px/1 Archivo,sans-serif;font-stretch:120%}
+.oc .big small{display:block;font:500 12px Montserrat,sans-serif;margin-top:4px}
+.oc img{position:absolute;right:14px;bottom:-30px;height:78%;width:auto;border-radius:0;transform:rotate(8deg);transition:transform .5s;filter:drop-shadow(0 18px 18px rgba(0,0,0,.18))}
+.oc:hover img{transform:rotate(2deg) translateY(-10px)}
+.oc .go{font:700 12px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-top:12px}
+.oc1{background:#e9e1f6;color:#33204f}.oc1 .n,.oc1 .go{color:#8e6fc9}
+.oc2{background:#dcefe6;color:#0d3f35}.oc2 .n,.oc2 .go{color:#2fa583}
+.oc3{background:#f4dbe2;color:#5c1028}.oc3 .n,.oc3 .go{color:#c2405f}
+@media(max-width:860px){.ocards{grid-template-columns:1fr}.oc{min-height:260px}}
+.tgt{width:100%;border-collapse:collapse;font-size:15px;margin-top:18px}
+.tgt th{font:600 11px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#9b7a84;text-align:left;padding:8px 10px;border-bottom:1px solid #e7d3d9}
+.tgt td{padding:12px 10px;border-bottom:1px solid #eedde2;color:#2b141b}
+.tgt .o{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;color:#fff;font:700 12px Montserrat,sans-serif}
+.met{background:#dcefe6;color:#0d3f35;border-radius:99px;padding:3px 10px;font:600 12px Montserrat,sans-serif;white-space:nowrap}
+.ov.t1 .panel{background:#1f1530;border-color:#4d3378}.ov.t1 .kick,.ov.t1 .car dt{color:#b9a2ea}.ov.t1 .x{border-color:#b9a2ea;color:#b9a2ea}
+.ov.t2 .panel{background:#0b2a24;border-color:#1e6b57}.ov.t2 .kick,.ov.t2 .car dt{color:#6fd3b2}.ov.t2 .x{border-color:#6fd3b2;color:#6fd3b2}
+.ov.t3 .panel{background:#2b0c16;border-color:#7a1f3d}.ov.t3 .kick,.ov.t3 .car dt{color:#f3a3b6}.ov.t3 .x{border-color:#f3a3b6;color:#f3a3b6}
+.ov .panel .car dt::after{background:rgba(255,255,255,.14)}
+</style>
+<section id="fyp" class="view" hidden>
+<div class="fy-hero">
+<div class="fy-top"><img src="img/msfea-logo.png" alt="AUB Maroun Semaan Faculty of Engineering and Architecture"><span>INDE 501 · Final Year Project · 2026–27</span></div>
+<div class="fy-in">
+<div>
+<h1 class="fy-h">Final Year Project</h1>
+<p class="fy-s">Nuraya × Baroody Group</p>
+<p class="fy-p">Data-driven replenishment, layout and demand planning for a Lebanese skincare manufacturer. I led the team of five and owned the demand forecast.</p>
+<div class="fy-k"><div><b>−35%</b>material cost</div><div><b>−31%</b>handling distance</div><div><b>−27%</b>forecast error</div><div><b>0</b>orders beyond shelf life</div></div>
+<div class="fy-partners"><span>In partnership with</span><span class="chip"><img src="img/baroody-logo.jpg" alt="Baroody Group S.A.L."></span></div>
+</div>
+<div class="fy-tube"><img src="img/nuraya-handcream.webp" alt="Nuraya hand cream tube"></div>
+</div></div>
+
+<div class="band fy-light"><div class="wrap">
+<div class="ven">
+<div><p class="sub">Context</p><h2>Two brands, one factory, shared materials</h2>
+<p>Nuraya, a premium brand launched in 2025, and Ideal, an established export brand, share one factory, one warehouse and several materials. Planning ran on one ordering rule for everything and on experience, so expensive materials expired while others ran short.</p>
+<dl class="meta" style="border-color:#e7d3d9"><div><dt style="color:#c2405f">Team</dt><dd>Ella Abi Farah, Sheryl El Hajj, Lynn Kabban, Elena Tayyar</dd></div><div><dt style="color:#c2405f">Advisor</dt><dd>Dr. Jacques Abboud</dd></div><div><dt style="color:#c2405f">Instructor</dt><dd>Dr. Nabil Nehme</dd></div></dl></div>
+<svg viewBox="0 0 480 320" role="img" aria-label="Venn diagram: Nuraya and Ideal overlap on shared materials, one factory and one warehouse">
+<circle cx="180" cy="160" r="125" fill="#f3b6c3" fill-opacity=".55"/><circle cx="300" cy="160" r="125" fill="#c9b6ee" fill-opacity=".55"/>
+<g font-family="Montserrat,sans-serif" text-anchor="middle" fill="#2b141b">
+<text x="125" y="150" font-weight="700" font-size="20">Nuraya</text><text x="125" y="172" font-size="12">Premium · 17 SKUs</text><text x="125" y="190" font-size="12">since 2025</text>
+<text x="355" y="150" font-weight="700" font-size="20">Ideal</text><text x="355" y="172" font-size="12">Established brand</text><text x="355" y="190" font-size="12">exports regionally</text>
+<text x="240" y="138" font-weight="700" font-size="13">Shared</text><text x="240" y="158" font-size="11.5">materials</text><text x="240" y="176" font-size="11.5">factory</text><text x="240" y="194" font-size="11.5">warehouse</text></g></svg>
+</div>
+
+<div class="team">
+<figure class="team-pic"><img src="img/fyp-team.jpg" alt="The five FYP team members in suits outside the Ray R. Irani Oxy Engineering Complex at AUB" loading="lazy"></figure>
+<div><p class="sub">The team</p><h2>Five IE seniors, <span class="scr">one</span> factory</h2>
+<p>Ella Abi Farah, Zoe Abi Khalil, Sheryl El Hajj, Lynn Kabban and Elena Tayyar. I led the team and was our main contact with Baroody, from site visits and data requests to keeping the scope agreed with management.</p>
+<p>Each of us owned part of the work, and we checked every analysis twice, in Python and Excel, before trusting a number.</p></div>
+</div>
+<p class="sub" style="margin-top:52px">Three objectives · click one to open it</p>
+<div class="ocards">
+<button class="oc oc1" data-open="o1"><span class="n">Objective 01</span><h3>Replenishment policy</h3><p>When and how much to order, for each shared material.</p><span class="big">−35%<small>annual cost</small></span><span class="go">Open →</span><img src="img/nuraya-foam.webp" alt=""></button>
+<button class="oc oc2" data-open="o2"><span class="n">Objective 02</span><h3>Layout redesign</h3><p>Move material smarter, not rooms.</p><span class="big">−31%<small>handling distance</small></span><span class="go">Open →</span><img src="img/nuraya-serum.webp" alt=""></button>
+<button class="oc oc3" data-open="o3"><span class="n">Objective 03 · my lead</span><h3>Demand &amp; forecast</h3><p>Measure demand before forecasting it.</p><span class="big">−27%<small>forecast error</small></span><span class="go">Open →</span><img src="img/nuraya-handcream.webp" alt=""></button>
+</div>
+
+<p class="sub" style="margin-top:56px">Results</p>
+<h2>Every quantitative target is met</h2>
+<table class="tgt stack"><thead><tr><th>Obj.</th><th>Indicator</th><th>Before</th><th>After</th><th>Status</th></tr></thead><tbody>
+<tr><td data-l="Obj."><span class="o" style="background:#8e6fc9">1</span></td><td data-l="Indicator">Material service level</td><td data-l="Before">Not defined</td><td data-l="After">95% by design</td><td data-l="Status"><span class="met">Met</span></td></tr>
+<tr><td data-l="Obj."><span class="o" style="background:#8e6fc9">1</span></td><td data-l="Indicator">Annual ordering, holding and expiry cost</td><td data-l="Before">$11,415</td><td data-l="After">$7,398</td><td data-l="Status"><span class="met">Met</span></td></tr>
+<tr><td data-l="Obj."><span class="o" style="background:#2fa583">2</span></td><td data-l="Indicator">Weekly handling, production to truck</td><td data-l="Before">1,071 m</td><td data-l="After">742 m</td><td data-l="Status"><span class="met">Met</span></td></tr>
+<tr><td data-l="Obj."><span class="o" style="background:#c2405f">3</span></td><td data-l="Indicator">Forecast error (WAPE)</td><td data-l="Before">50.0%</td><td data-l="After">39.5%</td><td data-l="Status"><span class="met">Met</span></td></tr>
+</tbody></table>
+<div class="files" style="margin-top:22px"><a href="files/FYP-Fall-2026-Report.pdf" target="_blank" style="border-color:#c2405f;color:#7a1f3d">Full fall report <span>PDF</span></a></div>
+
+<p class="sub" style="margin-top:56px">Where the curriculum shows up</p>
+<div class="tiles lt">
+<div><b>Inventory &amp; supply chain</b><span>EOQ, safety stock, reorder points, risk pooling</span></div>
+<div><b>Facility planning</b><i>INDE 402</i><span>Systematic Layout Planning, CRAFT</span></div>
+<div><b>Data analytics</b><i>INDE 535</i><span>Demand classification, smoothing, back-tests</span></div>
+<div><b>Simulation</b><i>INDE 504</i><span>Spring: Arena test under uncertainty</span></div>
+</div>
+</div></div>
+
+<div class="band reflect"><div class="wrap">
+<h2>Reflection</h2>
+<div class="rgrid">
+<div><h3>What was hard</h3><p>The data. We kept needing more, and some of it Baroody couldn't share, since formulations are confidential. Key sales data arrived a week before the report was due.</p></div>
+<div><h3>What worked</h3><p>Building every model as a tool, so real data recalculated everything the same day, and building each analysis twice, in Python and Excel.</p></div>
+<div><h3>What I'd do differently</h3><p>Agree on the exact deliverables and data with the company, in writing, in the first weeks. Most of our rework came from assumptions nobody checked early.</p></div>
+</div></div></div>
+<div class="band" style="padding-block:20px"><div class="wrap next"><a href="#home">← Home</a><a href="#internship">Internship →</a></div></div>
+
+<div class="ov t1" id="o1" hidden role="dialog" aria-modal="true" aria-labelledby="to1"><div class="panel">
+<button class="x" aria-label="Close">×</button>
+<p class="kick">Objective 01 · Replenishment</p>
+<h2 id="to1">The right order size moves in opposite directions</h2>
+<div class="two" style="margin-top:22px">
+<dl class="car">
+<div><dt>Challenge</dt><dd>Every material was ordered on the same three-month cycle with one 20,000-unit buffer. One $45,000 Lanolin order covered 36 months of use, beyond its shelf life.</dd></div>
+<div><dt>Approach</dt><dd>A continuous-review policy for six shared materials: order size capped by shelf life, safety stock for demand and lead-time swings, risk pooling across both brands, and an ORDER NOW signal.</dd></div>
+<div><dt>Result</dt><dd>Lanolin lots drop from 3,000 to 924 kg, cheap packaging is ordered less often, and two Dubai ingredients ship together twice a year. Cost falls from $11,415 to $7,398 a year.</dd></div>
+</dl>
+<figure class="frame"><img src="img/obj1-cost.jpg" alt="Annual cost per material, current versus proposed" loading="lazy"><figcaption>Annual cost per material, current vs proposed.</figcaption></figure>
+</div>
+<div class="files"><a href="files/FYP-Fall-2026-Report.pdf" target="_blank">Report, section 5.3 <span>PDF</span></a></div>
+</div></div>
+
+<div class="ov t2" id="o2" hidden role="dialog" aria-modal="true" aria-labelledby="to2"><div class="panel">
+<button class="x" aria-label="Close">×</button>
+<p class="kick">Objective 02 · Layout</p>
+<h2 id="to2">Move material smarter, not rooms</h2>
+<div class="two" style="margin-top:22px">
+<dl class="car">
+<div><dt>Challenge</dt><dd>Each batch crossed the floor three times, and raw materials shared a corridor and door with finished goods.</dd></div>
+<div><dt>Approach</dt><dd>Systematic Layout Planning, a Python CRAFT program, and a check against all 48 feasible room arrangements.</dd></div>
+<div><dt>Result</dt><dd>Today's room layout is already the best. Kitting each batch on one trolley and a skincare zone beside the truck bay cut handling by 31%, with no capital cost.</dd></div>
+</dl>
+<figure class="frame"><img src="img/obj2-flow.jpg" alt="Floor plan with current material flow" loading="lazy"><figcaption>Each batch crosses the floor three times today.</figcaption></figure>
+</div>
+<div class="files"><a href="files/FYP-Fall-2026-Report.pdf" target="_blank">Report, section 5.4 <span>PDF</span></a></div>
+</div></div>
+
+<div class="ov t3" id="o3" hidden role="dialog" aria-modal="true" aria-labelledby="to3"><div class="panel">
+<button class="x" aria-label="Close">×</button>
+<p class="kick">Objective 03 · Demand · my lead</p>
+<h2 id="to3">Measure demand before forecasting it</h2>
+<div class="two" style="margin-top:22px">
+<dl class="car">
+<div><dt>Challenge</dt><dd>Nuraya grew 60% in its second year but swings 57% month to month, so nobody knew how much to plan for.</dd></div>
+<div><dt>Approach</dt><dd>Classified the demand pattern, segmented 17 products with ABC–XYZ, and compared five forecasting methods in a rolling back-test.</dd></div>
+<div><dt>Result</dt><dd>Peaks repeat at the same events every year. Forecasting from last year's same month cut error by 27%, which sets the spring plan: a baseline plus an event calendar.</dd></div>
+</dl>
+<div style="display:grid;gap:14px">
+<figure class="frame"><img src="img/obj3-sales.jpg" alt="Nuraya monthly sales, event months in red" loading="lazy"><figcaption>Monthly sales since launch; event months in red.</figcaption></figure>
+<figure class="frame"><img src="img/obj3-forecast.jpg" alt="Actual sales versus three forecasts" loading="lazy"><figcaption>Actual sales vs three forecasting methods.</figcaption></figure></div>
+</div>
+<div class="files"><a href="files/FYP-Fall-2026-Report.pdf" target="_blank">Report, section 5.5 <span>PDF</span></a></div>
+</div></div>
+</section>
+
+<!-- ============ INTERNSHIP ============ -->
+<section id="internship" class="view" hidden>
+<div class="band phead"><div class="wrap">
+<div class="strip"><b>Zoe Abi Khalil</b><span>Internship</span><span>Summer 2026</span></div>
+<h1 class="mega">My<br>Experience</h1>
+<p class="subline">Amazon, Dubai · Retail Vendor Manager Intern, Direct Imports Parity (MENA).</p>
+<div class="dxb" aria-hidden="true"><svg viewBox="0 0 1200 230" fill="none" stroke="#e0a3a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<g class="tw" opacity=".9"><circle cx="1060" cy="62" r="26"/><path d="M1060 22v-10M1060 112v-10M1020 62h-10M1110 62h-10M1032 34l-7-7M1095 97l-7-7M1088 34l7-7M1025 97l7-7"/></g>
+<g opacity=".7"><path d="M150 40l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M780 30l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M470 70l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+<path d="M20 190h1160" stroke-width="1.5"/>
+<path d="M90 190v-60h40v60M90 130l20-30 20 30M100 145h20M100 160h20" />
+<path d="M150 190v-80h34v80M150 110l17-22 17 22M158 130h18M158 150h18"/>
+<path d="M260 190v-30h12v-30h10v-35h8v-30h6v-20l3-25 3 25v20h6v30h8v35h10v30h12v30"/>
+<path d="M360 190V95q50 20 70 95" /><path d="M360 95l-6-10M360 110q30 10 46 40M360 125q22 8 34 30"/>
+<path d="M470 190v-20M520 190v-20"/><ellipse cx="495" cy="135" rx="42" ry="30"/><ellipse cx="495" cy="135" rx="22" ry="14"/>
+<path d="M580 190v-95h70v95M594 190v-81h42v81"/>
+<path d="M720 190q-4-50 6-78"/><path d="M726 112q-26-6-40 8M726 112q-24-18-42-12M726 112q22-14 40-6M726 112q26 0 34 16M726 112q-4-20 8-30"/>
+<path d="M800 200q40 10 120 0l-14 14h-92z"/><path d="M860 200V130l50 62M860 140l-34 52"/>
+<path d="M780 214q20-6 40 0t40 0 40 0 40 0 40 0" opacity=".7"/>
+<path d="M960 190v-50l10-12v-25l6-6v-20l4-18 4 18v20l6 6v25l10 12v50"/>
+<path d="M1060 190v-44q0-12 14-12t14 12v44M1074 134v-14"/>
+<path d="M1120 190q8-26 26-30 4-18 16-16 6 4 0 10 8 10 6 36M1134 190v-6M1158 190v-6"/>
+</g></svg></div>
+<div class="kpis">
+<div class="kpi"><b>50+</b>brands ranked by my model</div>
+<div class="kpi"><b>~150</b>brands tracked monthly</div>
+<div class="kpi"><b>2</b>peak seasons as acting Instock Manager</div>
+</div>
+</div></div>
+
+<div class="band"><div class="wrap">
+<div class="amzg">
+<figure><img src="img/amz-office.jpg" alt="The atrium of Amazon's Dubai office, with plants and a curved wooden ceiling" loading="lazy"><figcaption>The Dubai office</figcaption></figure>
+<figure class="wide"><img src="img/amz-team.jpg" alt="Zoe with the DIP MENA team at her farewell, with balloons and cake" loading="lazy"><figcaption>My last day with the DIP MENA team</figcaption></figure>
+<figure><img src="img/amz-sign.jpg" alt="Amazon sign in the office lobby" loading="lazy"><figcaption>Where every morning started</figcaption></figure>
+</div>
+<div class="lead2 overview" style="margin-bottom:40px">
+<div><p class="sub">The role</p>
+<p>The Direct Imports Parity team brings international brands to Amazon's UAE and Saudi stores, so customers can buy locally what they'd otherwise import. I helped decide which brands to go after, then made sure that selection landed.</p></div>
+<dl class="meta" style="margin:0">
+<div><dt>Team</dt><dd>Direct Imports Parity (MENA)</dd></div>
+<div><dt>Program</dt><dd>Global Purchasing Program</dd></div>
+<div><dt>Dates</dt><dd>June – September 2026</dd></div>
+<div><dt>Tools</dt><dd>SQL, Excel, AWS QuickSight</dd></div>
+</dl>
+</div>
+
+<p class="sub">What I did · tap a card to flip it</p>
+<div class="flips">
+<button class="flip" aria-pressed="false"><span class="flip-in"><span class="face front"><span class="k">01</span><b>Selection-gap model</b><span class="hint">Analysis · flip ↻</span></span><span class="face back"><b>Built from scratch</b><p>Sized where UAE and KSA customers buy cross-border, separated proven demand from estimates, and ranked 50+ priority brands.</p></span></span></button>
+<button class="flip" aria-pressed="false"><span class="flip-in"><span class="face front"><span class="k">02</span><b>Partner pipeline</b><span class="hint">Execution · flip ↻</span></span><span class="face back"><b>Booking to arrival</b><p>Tracked agreements and shipments, fixed vendor issues and escalated at-risk cases so Back-to-School and Q4 landed on time.</p></span></span></button>
+<button class="flip" aria-pressed="false"><span class="flip-in"><span class="face front"><span class="k">03</span><b>Team reporting</b><span class="hint">Reporting · flip ↻</span></span><span class="face back"><b>Dashboard and monthly report</b><p>A daily-refreshing dashboard on SQL-filtered data, and a monthly report on ~150 brands to decide who to approach next.</p></span></span></button>
+<button class="flip" aria-pressed="false"><span class="flip-in"><span class="face front"><span class="k">04</span><b>Acting Instock Manager</b><span class="hint">Leadership · flip ↻</span></span><span class="face back"><b>Covering the team lead</b><p>Ran the weekly UAE/KSA cadence, aligned Operations and vendors, and published the scorecard.</p></span></span></button>
+</div>
+
+<blockquote class="quote">“To bring together scattered sources into a clean UI which will help us deliver outcomes, is seriously impressive work in a short period.”<cite>Apaar Arora, DIP MENA team, in a team shout-out</cite></blockquote>
+
+<div style="margin-top:40px">
+<details class="acc">
+<summary><span class="no">↳</span><span class="ttl"><b>How the work fit together</b><span>A simplified diagram of the method</span></span><span class="stat"></span><span class="pl" aria-hidden="true"></span></summary>
+<div class="acc-body"><div class="frame" role="img" aria-label="Flow: scattered demand sources feed the selection-gap model, which produces a ranked brand list; partner agreements and shipments follow; a dashboard and monthly report feed back into prioritization">
+<svg viewBox="0 0 1000 250" font-family="Montserrat,sans-serif" font-size="15" style="width:100%;height:auto;display:block">
+<defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a67c52"/></marker></defs>
+<g fill="none" stroke="#a67c52" stroke-width="2.5" marker-end="url(#a2)"><path d="M170 60H215"/><path d="M370 60H415"/><path d="M570 60H615"/><path d="M770 60H815"/><path d="M900 95V190H520"/><path d="M380 190H295V100"/></g>
+<g stroke="#4a3022" stroke-width="1.5" fill="#f8f3ea"><rect x="20" y="25" width="150" height="70" rx="10"/><rect x="220" y="25" width="150" height="70" rx="10" fill="#4a3022"/><rect x="420" y="25" width="150" height="70" rx="10"/><rect x="620" y="25" width="150" height="70" rx="10"/><rect x="820" y="25" width="160" height="70" rx="10"/><rect x="380" y="160" width="140" height="60" rx="10" fill="#4a3022"/></g>
+<g text-anchor="middle" fill="#2b1d16"><text x="95" y="56" font-weight="500">Scattered</text><text x="95" y="76">demand sources</text><text x="295" y="56" font-weight="500" fill="#f8f3ea">Selection-gap</text><text x="295" y="76" fill="#f8f3ea">model</text><text x="495" y="56" font-weight="500">Ranked list</text><text x="495" y="76">50+ brands</text><text x="695" y="56" font-weight="500">Partner</text><text x="695" y="76">agreements</text><text x="900" y="56" font-weight="500">Shipments</text><text x="900" y="76">booked → arrived</text><text x="450" y="187" font-weight="500" fill="#f8f3ea">Dashboard +</text><text x="450" y="206" fill="#f8f3ea">monthly report</text><text x="710" y="182" fill="#7a6656" font-size="13">performance feeds back</text><text x="215" y="140" fill="#7a6656" font-size="13">re-prioritize</text></g>
+</svg><p class="small" style="margin:8px 0 0">Amazon data, brand names and internal tools are confidential and not shown.</p></div></div>
+</details>
+<details class="acc">
+<summary><span class="no">↳</span><span class="ttl"><b>Earlier internship: Sécurité Assurance</b><span>Beirut · January – February 2025</span></span><span class="stat"></span><span class="pl" aria-hidden="true"></span></summary>
+<div class="acc-body"><dl class="car">
+<div><dt>What I did</dt><dd>Mapped operations across three departments, found where hand-offs stalled, and designed a risk-assessment matrix that management adopted.</dd></div>
+<div><dt>Why it mattered</dt><dd>My first time using process mapping outside a classroom, and the starting point for the work above.</dd></div>
+</dl></div>
+</details>
+</div>
+</div></div>
+
+<div class="band reflect"><div class="wrap">
+<h2>Reflection</h2>
+<div class="rgrid">
+<div><h3>What was hard</h3><p>Scale. A huge business with its own tools and vocabulary, learned while delivering. “It's always Day 1” there made asking questions normal.</p></div>
+<div><h3>What the feedback showed</h3><p>What I want to be known for: turning scattered sources into something a team acts on, starting from the question they actually need answered.</p></div>
+<div><h3>How I grew</h3><p>Covering the team lead, I went from producing analysis to owning a weekly cadence. I learned to escalate early and clearly.</p></div>
+</div></div></div>
+<div class="band" style="padding-block:20px"><div class="wrap next"><a href="#fyp">← Final Year Project</a><a href="#projects">Projects →</a></div></div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<style>
+.bars{display:grid;gap:12px;margin:8px 0 4px}
+.bars .row{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
+.trk{display:grid;gap:3px}
+.bar{height:14px;border-radius:3px;display:flex;align-items:center}
+.bar i{font-style:normal;font-size:12px;padding-left:6px;white-space:nowrap}
+.leg{display:flex;gap:14px;font-size:13px;flex-wrap:wrap;margin-bottom:10px}.leg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;background:var(--c)}
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.photos img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.preflect{margin-top:26px;padding:24px 28px;background:#170e09;border-radius:4px;border-left:1px solid var(--t)}
+.preflect p{margin:0;color:#e2d4bf}.preflect h3{font:700 24px Archivo,sans-serif;color:var(--t);margin-bottom:8px}
+</style>
+<section id="projects" class="view" hidden>
+<div class="band phead"><div class="wrap">
+<div class="strip"><b>Zoe Abi Khalil</b><span>Projects</span><span>2025 – 2026</span></div>
+<h1 class="mega">Projects</h1>
+<p class="subline">Six projects, six ways of solving a problem.</p>
+<p class="hint2">Click a project to open it.</p>
+</div></div>
+<div class="band"><div class="wrap">
+<div class="ptiles">
+<button class="ptile" data-open="m-504"><span class="ph cov c504"><span class="cv-k">INDE 504</span><svg viewBox="0 0 200 120" class="cv-art" aria-hidden="true"><g fill="none" stroke="#9fd3e0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 78h70l-8 14H24z"/><path d="M34 78V62h26v16M44 62V50h8v12"/><path d="M8 100q10-6 20 0t20 0 20 0 20 0"/><rect x="112" y="46" width="30" height="46" rx="4"/><path d="M112 58h30M112 70h30"/><path d="M150 82h34v10h-34zM156 82v-12h14l8 12"/><circle cx="158" cy="96" r="4"/><circle cx="178" cy="96" r="4"/><path d="M86 70h22" stroke-dasharray="3 4"/></g></svg><span class="cv-n">500<small>truckloads delivered on time with tanks</small></span></span><span class="tx"><span class="k">INDE 504 · Simulation</span><b>Refinery port transport strategy</b><span class="d">Should a refinery offload ships into tanks or straight into trucks?</span><span class="open">Open project →</span></span></button>
+<button class="ptile" data-open="m-402"><span class="ph cov c402"><span class="cv-k">INDE 402</span><svg viewBox="0 0 200 120" class="cv-art" aria-hidden="true"><g fill="none" stroke="#ffd9c7" stroke-width="2" stroke-linecap="round"><circle cx="100" cy="58" r="30"/><circle cx="100" cy="58" r="20"/><path d="M52 30v22q0 8 6 8v32M46 30v16M58 30v16M148 30q-10 8-10 26h10v36"/></g></svg><span class="cv-n">23%<small>of all movement cost from one flow</small></span></span><span class="tx"><span class="k">INDE 402 · Facility Planning</span><b>Paname kitchen flow study</b><span class="d">Where a busy Beirut restaurant loses time at peak hours.</span><span class="open">Open project →</span></span></button>
+<button class="ptile" data-open="m-535"><span class="ph cov c535"><span class="cv-k">INDE 535</span><svg viewBox="0 0 200 120" class="cv-art" aria-hidden="true"><path d="M10 50H190" stroke="#cfe9dd" stroke-opacity=".5"/><g fill="#e86a7d"><rect x="18" y="50" width="16" height="7" rx="2"/><rect x="44" y="50" width="16" height="50" rx="2"/><rect x="70" y="50" width="16" height="45" rx="2"/><rect x="96" y="50" width="16" height="25" rx="2"/><rect x="122" y="50" width="16" height="34" rx="2"/><rect x="148" y="50" width="16" height="27" rx="2"/></g><rect x="174" y="36" width="16" height="14" rx="2" fill="#7fe0b4"/></svg><span class="cv-n">+$287<small>simulated profit, up from about −$1,300</small></span></span><span class="tx"><span class="k">INDE 535 · Data Analytics</span><b>Power generator brokerage game</b><span class="d">Teaching a model when to bid, and how much.</span><span class="open">Open project →</span></span></button>
+<button class="ptile" data-open="m-513"><span class="ph cov c513"><span class="cv-k">INDE 513</span><span class="cv-shot"><img src="img/sa-dashboard.jpg" alt="" loading="lazy"></span><span class="cv-n sm">13 tables · live website</span></span><span class="tx"><span class="k">INDE 513 · Information Systems</span><b>Sécurité Assurance claims database</b><span class="d">A working database and website for an insurer's motor line.</span><span class="open">Open project →</span></span></button>
+<button class="ptile" data-open="m-661"><span class="ph cov c661"><span class="cv-k">ENMG 661</span><span class="cv-pp"><img class="pb" src="img/propod-bottle.webp" alt="" loading="lazy"><img class="p1" src="img/propod-pod-straw.webp" alt="" loading="lazy"><img class="p2" src="img/propod-pod-choc.webp" alt="" loading="lazy"></span><span class="cv-n sm">PRO<b>POD</b><small>Protein in 0:03</small></span></span><span class="tx"><span class="k">ENMG 661 · Strategy</span><b>ProPod launch strategy</b><span class="d">How to bring a pod-based protein shaker to market.</span><span class="open">Open project →</span></span></button>
+<button class="ptile" data-open="m-412"><span class="ph cov c412"><span class="cv-k">INDE 412</span><span class="cv-phone"><img src="img/list-app.jpg" alt="" loading="lazy"></span><span class="cv-n sm">10<small>exclusive restaurant partners</small></span></span><span class="tx"><span class="k">INDE 412 · Entrepreneurship</span><b>LIST restaurant booking app</b><span class="d">A two-sided booking startup for Beirut's restaurants.</span><span class="open">Open project →</span></span></button>
+</div>
+</div></div>
+<div class="band" style="padding-block:20px"><div class="wrap next"><a href="#internship">← Internship</a><a href="#highlights">Highlights →</a></div></div>
+
+<div class="ov" id="m-504" hidden role="dialog" aria-modal="true" aria-labelledby="t504"><div class="panel">
+<button class="x" aria-label="Close">×</button>
+<p class="kick">INDE 504 · Discrete Event Simulation</p>
+<h2 id="t504">Vegetable oil refinery: port transport strategy</h2>
+<dl class="meta"><div><dt>Instructor</dt><dd>Dr. Bacel Maddah</dd></div><div><dt>Team</dt><dd>Four students</dd></div><div><dt>Date</dt><dd>Fall 2025</dd></div><div><dt>Tool</dt><dd>Arena</dd></div></dl>
+<div class="two" style="margin-top:26px">
+<dl class="car">
+<div><dt>Challenge</dt><dd>A refinery 5 km from an African port had to choose how to offload 15,000-tonne vessels: into port tanks, or straight into trucks.</dd></div>
+<div><dt>Approach</dt><dd>Both systems in Arena with triangular inputs for travel, loading and congestion, compared on throughput, waiting time and cost.</dd></div>
+<div><dt>Result</dt><dd>Direct loading delivered 475 of 500 truckloads, leaving 750 tonnes on the ship and 7 paid docking days. Tanks moved all 500. We recommended tanks.</dd></div>
+</dl>
+<figure class="frame"><img src="img/inde504-flow.jpg" alt="Process flow diagram comparing tank-based and direct truck offloading" loading="lazy"><figcaption>The two strategies we modelled.</figcaption></figure>
+</div>
+<div class="preflect"><h3>Reflection</h3><p>With no real data, every input came from engineering judgment, and I learned to say so openly. A deadlock in our tank model only showed up when we watched the animation truck by truck. And waiting times barely differed: the real case for tanks was throughput and demurrage risk.</p></div>
+<div class="files"><a href="files/INDE504-Simulation-Report.pdf" target="_blank">Report <span>PDF</span></a></div>
+</div></div>
+
+<div class="ov" id="m-402" hidden role="dialog" aria-modal="true" aria-labelledby="t402"><div class="panel">
+<button class="x" aria-label="Close">×</button>
+<p class="kick">INDE 402 · Facility Planning and Material Handling</p>
+<h2 id="t402">Paname kitchen flow study</h2>
+<dl class="meta"><div><dt>Instructor</dt><dd>Dr. Karim Zahed</dd></div><div><dt>Team</dt><dd>Four students</dd></div><div><dt>Date</dt><dd>Spring 2026</dd></div><div><dt>Methods</dt><dd>From-to chart, distance matrix, CRAFT cost</dd></div></dl>
+<div class="two" style="margin-top:26px">
+<dl class="car">
+<div><dt>Challenge</dt><dd>Paname's Naqqache branch serves 240+ covers on weekends across three courses. We wanted to find where its layout and service flow slow things down at peak.</dd></div>
+<div><dt>Approach</dt><dd>Interviewed the manager and supervisor, then tracked eight tables from arrival to departure during a full Friday lunch peak. We built a from-to chart and distance matrix and scored every flow by its CRAFT movement cost.</dd></div>
+<div><dt>Result</dt><dd>One flow, dirty dishes from the dining room to a small dishwashing area 9 m away, makes up 23% of the restaurant's total movement cost. We also found a single kitchen door used both ways and order errors that depend on waiters' memory.</dd></div>
+</dl>
+<div style="display:grid;gap:12px">
+<div class="prob"><b>01 · Dishwashing bottleneck</b><span>35 trips/hour from the pass and 28 from the dining room into an area that is small for the volume it handles.</span></div>
+<div class="prob"><b>02 · One door, two directions</b><span>Food going out and dishes coming back share one door, breaking the directed-flow principle.</span></div>
+<div class="prob"><b>03 · Peak coordination strain</b><span>Waiters memorize orders before reaching one of two terminals, so small items get forgotten.</span></div>
+</div>
+</div>
+<div class="preflect"><h3>Reflection</h3><p>The staff already knew the dishwashing area was congested. What we added was a number: by putting a cost on every flow, a feeling became 23% of total movement, which is far easier to act on. Watching the floor at 90% capacity also showed me that good processes, like Paname's three-level quality check, can still fail when they depend on people remembering under pressure.</p></div>
+<div class="files"><a href="files/INDE402-Paname-Report.pdf" target="_blank">Report <span>PDF</span></a></div>
+</div></div>
+
+<div class="ov" id="m-535" hidden role="dialog" aria-modal="true" aria-labelledby="t535"><div class="panel">
+<button class="x" aria-label="Close">×</button>
+<p class="kick">INDE 535 · Data Analytics for OR &amp; Financial Engineering</p>
+<h2 id="t535">Power generator brokerage game</h2>
+<dl class="meta"><div><dt>Instructor</dt><dd>Dr. Maher Nouiehed</dd></div><div><dt>Team</dt><dd>Four students</dd></div><div><dt>Date</dt><dd>Spring 2026</dd></div><div><dt>Tools</dt><dd>Python, scikit-learn</dd></div></dl>
+<div class="two" style="margin-top:26px">
+<dl class="car">
+<div><dt>Challenge</dt><dd>Ten teams quote prices on 4,500 generator service requests a round. Winning earns a commission, but every bid costs a penalty and some requests are fraud. Our early rounds all lost money.</dd></div>
+<div><dt>Approach</dt><dd>Two Random Forests trained on 676,391 requests: one flags fraud, one predicts what the customer will pay. We bid only when fraud risk is low and the 150 trees agree on the price, at 98% of the prediction. A grid search against 8 simulated competitors tuned the rule.</dd></div>
+<div><dt>Result</dt><dd>Simulated profit went from about −$1,300 to +$287, positive in all 20 competitor seeds. On round 9 data it placed 132 bids averaging $891, close to that round's winner.</dd></div>
+</dl>
+<div class="frame" style="padding:18px"><p class="small" style="margin:0 0 10px;color:#6f5a48">Score per round: practice rounds vs the final strategy (simulated)</p>
+<div class="rbars" role="img" aria-label="Practice round scores: round 1 −287, round 2 −2,446, round 3 −2,181, round 7 −1,225, round 8 −1,647, round 9 −1,317. Final strategy simulated mean +287."><div class="rb"><span>R1</span><div class="rt"><i class="neg" style="width:5.9%"></i></div><em>-287</em></div><div class="rb"><span>R2</span><div class="rt"><i class="neg" style="width:50.0%"></i></div><em>-2,446</em></div><div class="rb"><span>R3</span><div class="rt"><i class="neg" style="width:44.6%"></i></div><em>-2,181</em></div><div class="rb"><span>R7</span><div class="rt"><i class="neg" style="width:25.1%"></i></div><em>-1,225</em></div><div class="rb"><span>R8</span><div class="rt"><i class="neg" style="width:33.7%"></i></div><em>-1,647</em></div><div class="rb"><span>R9</span><div class="rt"><i class="neg" style="width:26.9%"></i></div><em>-1,317</em></div><div class="rb fin"><span>Final</span><div class="rt"><i class="pos" style="width:5.9%"></i></div><em>+287</em></div></div></div>
+</div>
+<div class="preflect"><h3>Reflection</h3><p>We reacted to each bad round by swinging between very cautious and very aggressive, and landed in the middle ground that loses to both. What fixed it was listening to the data and our professor's feedback that we were quoting too low, then testing changes in a simulation instead of trusting intuition. Switching to a time-based validation split was humbling too: our fraud model's 0.93 AUC dropped to 0.59, and accepting that changed the whole design.</p></div>
+<div class="files"><a href="files/INDE535-Brokerage-Game-Report.pdf" target="_blank">Report <span>PDF</span></a></div>
+</div></div>
+<div class="ov" id="m-513" hidden role="dialog" aria-modal="true" aria-labelledby="t513"><div class="panel">
+<button class="x" aria-label="Close">×</button>
+<p class="kick">INDE 513 · Information Systems</p>
+<h2 id="t513">Sécurité Assurance: motor policy and claims database</h2>
+<dl class="meta"><div><dt>Instructor</dt><dd>Dr. Maysaa Jaafar</dd></div><div><dt>Team</dt><dd>Five students</dd></div><div><dt>Date</dt><dd>Fall 2026</dd></div><div><dt>Tools</dt><dd>SQLite, Python, Flask, diagrams.net</dd></div></dl>
+<div class="two" style="margin-top:26px">
+<dl class="car">
+<div><dt>Challenge</dt><dd>Model a Lebanese insurer's full motor cycle, from issuing a policy to closing a claim, so every business rule is enforced by the database itself.</dd></div>
+<div><dt>Approach</dt><dd>Business rules checked with the company, an ER model of 8 entities, normalization to 3NF, then a SQLite build with constraints, triggers and views. I was our contact with Sécurité Assurance and built the SQLite implementation and the website.</dd></div>
+<div><dt>Result</dt><dd>13 tables in 3NF, 13 operational queries, and 8 invalid actions the database correctly rejects, like a claim dated outside its policy. A live website lets staff search, add and report without writing SQL.</dd></div>
+</dl>
+<div style="display:grid;gap:14px">
+<figure class="frame"><img src="img/sa-dashboard.jpg" alt="Website dashboard with active policies, overdue instalments and open claims" loading="lazy"><figcaption>Dashboard: overdue instalments and open claims.</figcaption></figure>
+<figure class="frame"><img src="img/sa-rejected.jpg" alt="Claim form showing the database rejecting an incident date outside the policy term" loading="lazy"><figcaption>The database rejecting a claim outside the policy term.</figcaption></figure></div>
+</div>
+<div class="preflect"><h3>Reflection</h3><p>Having interned at Sécurité Assurance, I knew how its claims really move, which made the business rules easier to get right. The lesson I took was to let the database do the policing: a rule written as a constraint or trigger can't be forgotten by a busy employee. Taking it all the way to a working website made me think about the person using it, not just the schema.</p></div>
+<div class="files"><a href="https://securite-assurance-db.onrender.com" target="_blank" rel="noopener">Live website <span>may take a minute to wake</span></a><a href="files/INDE513-Securite-Database-Report.pdf" target="_blank">Report <span>PDF</span></a></div>
+</div></div>
+
+<div class="ov" id="m-661" hidden role="dialog" aria-modal="true" aria-labelledby="t661"><div class="panel">
+<button class="x" aria-label="Close">×</button>
+<p class="kick">ENMG 661 · Strategic Management of Technology</p>
+<h2 id="t661">ProPod: a winning launch strategy</h2>
+<dl class="meta"><div><dt>Instructor</dt><dd>M. Dandache</dd></div><div><dt>Team</dt><dd>Four students</dd></div><div><dt>Date</dt><dd>Fall 2026</dd></div><div><dt>Methods</dt><dd>Dialogue Decision Process, Monte Carlo</dd></div></dl>
+<div class="two" style="margin-top:26px">
+<dl class="car">
+<div><dt>Challenge</dt><dd>ProPod is a reusable shaker that releases a sealed protein pod into water in three seconds. It was designed and costed but never sold. How should it go to market, and where?</dd></div>
+<div><dt>Approach</dt><dd>Framed the decision, built a strategy table of 1,024 combinations, and turned it into four coherent strategies. We scored them on weighted criteria with a monthly cash-flow model, a tornado analysis and 5,000 Monte Carlo runs.</dd></div>
+<div><dt>Result</dt><dd>Launch in Lebanon first as a USD 150K staged pilot, with a month-12 go/no-go gate that also decides Dubai entry. That path has the highest risk-adjusted value, USD 118K, for half the funding of going to Dubai first.</dd></div>
+</dl>
+<div class="frame" style="padding:18px"><p class="small" style="margin:0 0 10px;color:#6f5a48">Risk-adjusted expected NPV by strategy (USD thousands)</p>
+<div class="rbars" role="img" aria-label="Risk-adjusted expected NPV: Lebanon then Dubai option 118, Dubai first 101, Lebanon only 24, gym network minus 180, platform play minus 208">
+<div class="rb fin" style="margin:0;padding:0;border:0"><span style="width:auto">A + Dubai</span><div class="rt"><i class="pos" style="width:28.4%"></i></div><em>+118</em></div>
+<div class="rb"><span>B · Dubai</span><div class="rt"><i class="pos" style="width:24.3%"></i></div><em>+101</em></div>
+<div class="rb"><span>A · Lebanon</span><div class="rt"><i class="pos" style="width:5.8%"></i></div><em>+24</em></div>
+<div class="rb"><span>D · Gyms</span><div class="rt"><i class="neg" style="width:43.3%"></i></div><em>−180</em></div>
+<div class="rb"><span>C · Platform</span><div class="rt"><i class="neg" style="width:50%"></i></div><em>−208</em></div>
+</div></div>
+</div>
+<div class="preflect"><h3>Reflection</h3><p>The analysis gave us an uncomfortable answer, and we reported it as it was: on its own, the Lebanon business is close to a coin flip. What changed my thinking was seeing its real value as a cheap test that buys information before buying scale. It also showed where to spend attention: demand and repeat buying swing the value far more than pod cost or price.</p></div>
+<div class="files"><a href="files/ENMG661-ProPod-Strategy-Report.pdf" target="_blank">Report <span>PDF</span></a></div>
+</div></div>
+
+<div class="ov" id="m-412" hidden role="dialog" aria-modal="true" aria-labelledby="t412"><div class="panel">
+<button class="x" aria-label="Close">×</button>
+<p class="kick">INDE 412 · Engineering Entrepreneurship</p>
+<h2 id="t412">LIST: a restaurant booking app for Beirut</h2>
+<dl class="meta"><div><dt>Instructor</dt><dd>Dr. Hasan Youness</dd></div><div><dt>Team</dt><dd>Five co-founders</dd></div><div><dt>My role</dt><dd>Marketing &amp; Customer Experience Manager</dd></div><div><dt>Date</dt><dd>Fall 2025</dd></div></dl>
+<div class="two" style="margin-top:26px">
+<dl class="car">
+<div><dt>Challenge</dt><dd>About 93% of Lebanese restaurants that take reservations still do it by phone or WhatsApp, with no confirmations, frequent no-shows and no guest data.</dd></div>
+<div><dt>Approach</dt><dd>A two-sided platform: a free diner app with cross-restaurant loyalty points, and a paid Command Center for restaurants with live floor plans, CRM and analytics. I led the marketing and customer experience plan, including influencer partnerships.</dd></div>
+<div><dt>Result</dt><dd>We contacted 27 restaurants: 14 were willing to onboard at launch and 10 agreed to exclusive partnerships. The plan projects break-even in just over two years on USD 123,600 of first-year capital.</dd></div>
+</dl>
+<div style="display:grid;gap:14px">
+<figure class="frame"><img src="img/list-command.jpg" alt="Mock-up of the LIST restaurant Command Center with a live floor plan" loading="lazy"><figcaption>The restaurant Command Center mock-up.</figcaption></figure></div>
+</div>
+<div class="preflect"><h3>Reflection</h3><p>A two-sided platform has to win both sides at once, and the restaurant side decides everything: diners only come if the good venues are there. That is why our free 6–12 month exclusivity offer mattered more than any ad campaign. Calling real restaurants also taught me that validation is a number you collect, not a feeling you have.</p></div>
+<div class="files"><a href="files/INDE412-LIST-Business-Plan.pdf" target="_blank">Business plan <span>PDF</span></a></div>
+</div></div>
+
+</section>
+
+<!-- ============ HIGHLIGHTS ============ -->
+<section id="highlights" class="view" hidden>
+<div class="band phead"><div class="wrap">
+<div class="strip"><b>Zoe Abi Khalil</b><span>Highlights</span><span>2020 – 2026</span></div>
+<h1 class="mega">Highlights</h1>
+<p class="subline">Leadership outside the classroom.</p>
+
+</div></div>
+<div class="band"><div class="wrap">
+<div class="dc">
+<figure class="dc-photo"><img src="img/180dc-ceremony.jpg" alt="Zoe with the 180 Degrees Consulting team at the Smile in a Box final ceremony, January 2026" loading="lazy"><figcaption>Final ceremony with my team, January 15, 2026.</figcaption></figure>
+<div class="dc-intro">
+<p class="kick">180 Degrees Consulting · AUB Chapter · 2025 – 2026</p>
+<h2>180DC × Smile in a Box</h2>
+<p>Smile in a Box is a Lebanese NGO that gets families to fill holiday gift boxes for underprivileged children. After Lebanon's crises, donors switched to giving cash and the hands-on, family-filled model faded. As Project Leader, I led five consultants to bring it back and make the box itself more memorable.</p>
+<dl class="meta" style="margin-top:18px"><div><dt>My role</dt><dd>Project Leader · sole client contact</dd></div><div><dt>Team</dt><dd>5 consultants + 1 partner</dd></div><div><dt>Advised by</dt><dd>FTI Consulting</dd></div></dl>
+</div></div>
+<div class="kpis dc-k">
+<div class="kpi"><b>25+</b>CSR partnerships to support the new model</div>
+<div class="kpi"><b>200+</b>children benefiting from the enhanced box</div>
+<div class="kpi"><b>15+</b>new pickup and partnership channels</div>
+<div class="kpi"><b>5 yrs</b>pause ended for the family-filled box</div>
+</div>
+<p class="sub" style="margin-top:34px">Click to open</p>
+<details class="acc">
+<summary><span class="no">01</span><span class="ttl"><b>Bringing families back to the box</b><span>Workstream 1 · community-fill partnerships</span></span><span class="stat">6<small>partner categories</small></span><span class="pl" aria-hidden="true"></span></summary>
+<div class="acc-body"><div class="two">
+<dl class="car">
+<div><dt>Challenge</dt><dd>Cash donations had replaced the personal act of choosing and packing a gift, and the NGO had no easy way for busy people to take part.</dd></div>
+<div><dt>Approach</dt><dd>Benchmarked 7 international gift-box NGOs, then designed one partner model across six channels, each with contacts and a week-by-week rollout plan.</dd></div>
+<div><dt>Result</dt><dd>A single, repeatable flow any partner can run: pick up a box, fill it at home, return it, and the NGO checks, sorts and distributes it. QR codes track every box.</dd></div>
+</dl>
+<div class="chips6"><span>Supermarkets</span><span>Malls</span><span>Schools &amp; universities</span><span>Scouts</span><span>Companies</span><span>Delivery apps &amp; couriers</span>
+<ol class="flow5"><li>Take a box</li><li>Fill at home</li><li>Return</li><li>Check &amp; sort</li><li>Deliver</li></ol></div>
+</div></div>
+</details>
+<details class="acc">
+<summary><span class="no">02</span><span class="ttl"><b>Making the box unforgettable</b><span>Workstream 2 · box and child experience</span></span><span class="stat">10+<small>personal touches</small></span><span class="pl" aria-hidden="true"></span></summary>
+<div class="acc-body"><div class="two">
+<dl class="car">
+<div><dt>Challenge</dt><dd>The box had become a handover of essentials. The NGO wanted fewer, richer boxes that make a child genuinely happy, without raising costs much.</dd></div>
+<div><dt>Approach</dt><dd>Compared how other NGOs design and hand out their boxes, then priced every add-on with real local suppliers.</dd></div>
+<div><dt>Result</dt><dd>A redesigned box with a hero toy, a handwritten donor note, keepsakes and festive extras, plus volunteer-led handover moments like Polaroid photos and activity stations at almost no cost.</dd></div>
+</dl>
+<div class="addons">
+<div><b>Hero toy</b><span>A toy car or doll chosen by the donor</span></div>
+<div><b>Donor note</b><span>A handwritten message inside: <bdi dir="rtl" lang="ar">من قلبي لقلبك</bdi></span></div>
+<div><b>Keepsakes</b><span>A bracelet or keychain for their school bag</span></div>
+<div><b>Memory moment</b><span>A Polaroid of the child with their box</span></div>
+</div>
+</div></div>
+</details>
+<details class="acc">
+<summary><span class="no">03</span><span class="ttl"><b>Before that: Consultant, MMKN NGO</b><span>2025 · Best Consultant of the cohort</span></span><span class="stat">1,000+<small>students reached</small></span><span class="pl" aria-hidden="true"></span></summary>
+<div class="acc-body"><dl class="car">
+<div><dt>What I did</dt><dd>Co-developed a psychosocial support framework that expanded MMKN's educational support to 1,000+ students across 20+ public schools.</dd></div>
+<div><dt>Recognition</dt><dd>Named Best Consultant of the cohort, with Honorary Distinction specifically for client communication. Promoted to Project Leader within eight months.</dd></div>
+</dl></div>
+</details>
+<div class="preflect"><h3>What leading it taught me</h3><p>Leading peers is different from leading a task. I had to give feedback to people my own age, keep two workstreams moving at once, and keep the client confident while the work was still rough. Being the only point of contact meant every expectation ran through me, which is exactly how I later ran the relationship with Baroody on my FYP.</p></div>
+<h2 style="margin-top:40px">Other recognition</h2>
+<ol class="tl">
+<li><b>2022</b><div><h3>Oxford University Leadership Program</h3><p>1st of 12 teams for best policy proposal; presented at the Oxford Union.</p></div></li>
+<li><b>2022–23</b><div><h3>Seniors Committee Manager</h3><p>Raised $15,000+ from 10+ sponsors, starting from zero.</p></div></li>
+<li><b>2020–22</b><div><h3>GC LAU Model United Nations</h3><p>Superior Position Paper Award; later trained 20+ delegates.</p></div></li>
+<li><b>AUB</b><div><h3>Dean's Honor List</h3><p>GPA 3.63/4.00 in Industrial Engineering.</p></div></li>
+</ol>
+</div></div>
+<div class="band" style="padding-block:20px"><div class="wrap next"><a href="#projects">← Projects</a><a href="#ahead">Looking Ahead →</a></div></div>
+</section>
+
+<!-- ============ LOOKING AHEAD ============ -->
+<section id="ahead" class="view" hidden>
+<div class="band phead"><div class="wrap">
+<div class="strip"><b>Zoe Abi Khalil</b><span>Looking Ahead</span><span>2027 →</span></div>
+<h1 class="mega">Looking<br>Ahead</h1>
+<p class="subline">What I'm taking with me.</p>
+<p class="hint2">Tap a card to flip it.</p>
+</div></div>
+<div class="band"><div class="wrap">
+<div class="flips">
+<button class="flip" aria-pressed="false"><span class="flip-in"><span class="face front"><span class="k">Strength</span><b>Turning scattered information into decisions</b><span class="hint">flip ↻</span></span><span class="face back"><b>Where it shows</b><p>One ranked list from many signals at Amazon. Tools that recalculate from paper records on my FYP. Recognition for clear client communication at 180DC.</p></span></span></button>
+<button class="flip" aria-pressed="false"><span class="flip-in"><span class="face front"><span class="k">Growing</span><b>Aligning early</b><span class="hint">flip ↻</span></span><span class="face back"><b>The lesson</b><p>My FYP lost time to deliverables nobody pinned down. Amazon taught me to escalate before problems grow. Say what you need, early and in writing.</p></span></span></button>
+<button class="flip" aria-pressed="false"><span class="flip-in"><span class="face front"><span class="k">Applied</span><b>Carrying lessons forward</b><span class="hint">flip ↻</span></span><span class="face back"><b>In practice</b><p>Owning a client at 180DC is how I ran the Baroody relationship. Learning Amazon from scratch is why I pushed for FYP data in our first meetings.</p></span></span></button>
+</div>
+<div class="lead2" style="margin-top:56px">
+<div><h2>Where it's going</h2>
+<p class="lede">Commercial strategy and e-commerce, where engineering methods meet partner and business decisions. After June 2027, I want to keep deciding what a business should go after, then making sure it lands.</p></div>
+<div class="preflect" style="margin:0"><h3>The habits I'm keeping</h3><p>Start with the real question, agree on it early, and build the answer so people actually use it. This portfolio will keep growing with me.</p>
+<div class="files"><a href="files/Zoe-Abi-Khalil-CV.pdf" target="_blank">Download my CV <span>PDF</span></a><a href="https://www.linkedin.com/in/zoe-abi-khalil" target="_blank" rel="noopener">LinkedIn</a></div></div>
+</div>
+</div></div>
+<div class="band" style="padding-block:20px"><div class="wrap next"><a href="#highlights">← Highlights</a><a href="#home">Back to Home</a></div></div>
+</section>
+</main>
+
+<footer class="band" style="background:#170e09;border-top:1px solid var(--line);color:#e6d8c3;padding-block:28px"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:15px">
+<span>Zoe Abi Khalil · Industrial Engineering, American University of Beirut</span><span>zoeeak@gmail.com</span></div></footer>
+
+<script>
+{
+const V=['home','fyp','internship','projects','highlights','ahead'];
+let lastBtn=null;
+const closeAll=()=>{for(const o of document.querySelectorAll('.ov'))o.hidden=true;document.body.style.overflow='';if(lastBtn){lastBtn.focus();lastBtn=null;}};
+const show=()=>{closeAll();const h=location.hash.slice(1);const id=V.includes(h)?h:'home';
+for(const s of document.querySelectorAll('.view'))s.hidden=s.id!==id;
+for(const a of document.querySelectorAll('.nav a')){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
+window.scrollTo(0,0);};
+addEventListener('hashchange',show);show();
+document.addEventListener('click',e=>{
+const f=e.target.closest('.flip');if(f){f.classList.toggle('on');f.setAttribute('aria-pressed',f.classList.contains('on'));return;}
+const o=e.target.closest('[data-open]');if(o){const m=document.getElementById(o.dataset.open);if(m){lastBtn=o;m.hidden=false;m.scrollTop=0;document.body.style.overflow='hidden';m.querySelector('.x').focus();}return;}
+if(e.target.closest('.x')||e.target.classList.contains('ov')){closeAll();}
+});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeAll();});
+const D=[['Cognitive effort',[2.2,4.2,6.2]],['Ownership',[3.5,4.8,6.3]],['Perceived learning',[4.0,5.5,6.7]],['Recall confidence',[3.8,4.6,6.2]]];
+const C=['#4a3022','#cdb595','#a67c52'];
+const hb=document.getElementById('hfbars');if(hb)hb.innerHTML=D.map(([k,v])=>`<div class="row"><span>${k}</span><div class="trk">${v.map((x,i)=>`<div class="bar" style="width:${x/7*100}%;background:${C[i]}"><i style="color:${i===1?'#2b1d16':'#f8f3ea'}">${x.toFixed(1)}</i></div>`).join('')}</div></div>`).join('');
+}
+</script>
+<style>
+/* presentation-cover vibe: bold expanded grotesk, uppercase titles, three-label strips */
+body{font-weight:400;font-size:16px;background:#140c08}
+h1,h2,h3{font-family:Archivo,sans-serif;font-weight:800!important;letter-spacing:-.01em}
+h2{font-stretch:118%;text-transform:uppercase;font-size:clamp(30px,4vw,52px);line-height:.95}
+h3{font-stretch:105%;font-weight:700!important}
+.mega{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900!important;text-transform:uppercase;text-align:center;font-size:clamp(46px,10.5vw,150px);line-height:.86;letter-spacing:-.03em;margin:clamp(28px,5vw,64px) auto;max-width:none!important;color:#f4eadc}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:14px;color:#e8dccb;align-items:end}
+.strip>*:nth-child(2){text-align:center}.strip>*:nth-child(3){text-align:right}
+.strip b{font-weight:700;color:#f4eadc}
+.strip.bot div{display:flex;flex-direction:column;gap:2px}.strip.bot span{font-weight:400;color:var(--mute)}
+.strip.bot div:nth-child(2){align-items:center}.strip.bot div:nth-child(3){align-items:flex-end}
+@media(max-width:600px){.strip{grid-template-columns:1fr;text-align:center!important;gap:6px}.strip>*{text-align:center!important}.strip.bot div{align-items:center!important}}
+.cover{background:#0d0705;padding:clamp(24px,3vw,40px) max(5vw,16px);border-bottom:1px solid var(--line);min-height:min(88vh,760px);display:flex;flex-direction:column;justify-content:space-between}
+.hero{background:transparent}.hero .wrap{align-items:start}
+.big{margin-bottom:12px}
+.hook{font:700 clamp(20px,2.2vw,26px)/1.3 Montserrat,sans-serif;color:var(--t);max-width:30ch}
+.phead{background:#0d0705!important;padding-top:clamp(24px,3vw,40px)!important}
+.phead .mega{margin-bottom:18px}
+.subline{text-align:center;margin:0 auto 6px;color:var(--mute);font-size:17px;max-width:60ch}
+.hint2{text-align:center;color:var(--t);font-weight:600;margin:14px 0 0}
+.kpis{margin-top:40px}.kpi b{font-stretch:115%;font-weight:800}
+.kick{font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.sub{font:700 13px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--t)}
+.meta dt{font:600 12px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.car dt{font:700 13px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.acc .ttl b,.ptile b,.front b,.explore b,.tiles b{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;text-transform:uppercase;font-size:20px;letter-spacing:-.005em}
+.acc .no,.front .k{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900}
+.acc .stat{font-stretch:115%;font-weight:800}
+.rgrid h3,.preflect h3,.facts h3{font:700 13px Montserrat,sans-serif!important;letter-spacing:.1em;text-transform:uppercase}
+.tl li>b{font-stretch:120%;font-weight:900;font-size:30px}
+.quote{font:600 clamp(20px,2.4vw,28px)/1.35 Montserrat,sans-serif;letter-spacing:-.01em}
+figcaption{font:500 13px Montserrat,sans-serif}
+.next a{font:700 14px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.brand{font:800 18px Archivo,sans-serif!important;font-stretch:115%;text-transform:uppercase;letter-spacing:.01em}
+.nav a{font-weight:500!important;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.big421{font-family:Archivo,sans-serif;font-stretch:120%;font-weight:900}
+.back b{font-family:Archivo,sans-serif;font-weight:800;font-size:18px}
+</style>
+<style>
+.hero .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)!important;align-items:center!important}
+.me{margin:0;position:relative;max-width:400px;justify-self:end;width:100%}
+.me img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:4px;filter:saturate(.92) contrast(1.03);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.me::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--t);border-radius:4px;z-index:-1}
+.pathbox .route{max-width:760px;margin:0 auto}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr!important}.me{max-width:420px;order:-1}}
+</style>
+<style>
+.qf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.qf div{border-top:1px solid var(--t);padding-top:12px}
+.qf b{display:block;font:900 26px/1 Archivo,sans-serif;font-stretch:120%;color:var(--m)}
+.qf span{font-size:13px;color:var(--mute)}
+@media(max-width:520px){.qf{grid-template-columns:1fr}}
+.cute{list-style:none;margin:0;padding:34px 0 10px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;position:relative}
+.cute::before{content:"";position:absolute;left:4%;right:4%;top:72px;border-top:2px dotted rgba(201,162,115,.6)}
+.cute li{position:relative;background:var(--cream);color:#2b1d16;border-radius:22px;padding:56px 14px 18px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 14px 30px rgba(0,0,0,.35);transform:rotate(-2deg);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.cute li:nth-child(even){transform:rotate(2deg) translateY(18px)}
+.cute li:hover{transform:rotate(0) translateY(-6px) scale(1.03)}
+.pi{position:absolute;top:-26px;left:50%;margin-left:-28px;width:56px;height:56px;border-radius:50%;background:#c9a273;display:grid;place-items:center;border:4px solid #140c08;box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.pi svg{width:26px;height:26px;fill:none;stroke:#2b1d16;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cute li:last-child .pi{background:#f4eadc;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.py{font:700 11px Montserrat,sans-serif;letter-spacing:.08em;background:#2b1d16;color:#f4eadc;border-radius:99px;padding:3px 10px}
+.cute b{font:800 17px/1.1 Archivo,sans-serif;font-stretch:110%;text-transform:uppercase;margin-top:6px}
+.cute small{font-size:12.5px;line-height:1.35;color:#6f5a48}
+@media(max-width:980px){.cute{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:52px}.cute::before{display:none}}
+@media(max-width:560px){.cute{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 12px}}
+</style>
+<style>
+.partners{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;margin:22px auto 4px}
+.lg-msfea{height:46px;width:auto;border-radius:0;opacity:.95}
+.px{font:300 26px Montserrat,sans-serif;color:var(--t)}
+.chip{background:var(--cream);border-radius:10px;padding:8px 16px;display:inline-flex;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.chip img{height:44px;width:auto;border-radius:0}
+@media(max-width:520px){.lg-msfea{height:34px}.chip img{height:34px}}
+.dxb{max-width:1100px;margin:16px auto 0}
+.dxb svg{width:100%;height:auto;display:block}
+.dxb .tw{transform-origin:1060px 62px;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<style>
+.dc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.dc-photo img{width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:50% 60%;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.dc-k{margin-top:40px}
+@media(max-width:860px){.dc{grid-template-columns:1fr}}
+.chips6{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.chips6>span{border:1px solid var(--t);color:var(--m);border-radius:99px;padding:7px 14px;font-size:14px}
+.flow5{list-style:none;counter-reset:f;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:0;margin:22px 0 0;width:100%}
+.flow5 li{counter-increment:f;background:var(--cream);color:#2b1d16;border-radius:14px;padding:12px 8px;text-align:center;font-size:13px;font-weight:600;position:relative}
+.flow5 li::before{content:counter(f);display:block;font:900 22px/1 Archivo,sans-serif;color:#a67c52;margin-bottom:4px}
+@media(max-width:520px){.flow5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.addons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.addons div{background:var(--cream);color:#2b1d16;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:4px;transform:rotate(-1deg)}
+.addons div:nth-child(even){transform:rotate(1.2deg)}
+.addons b{font:800 16px Archivo,sans-serif;text-transform:uppercase}.addons span{font-size:14px;color:#6f5a48}
+</style>
+<style>
+/* burgundy + blush layer */
+:root{--t:#e0a3a8;--cream:#f4e4de;--burg:#5c1a2a;--rose:#c9787f;--blush:#ecd7d0}
+.scr{font-family:"Pinyon Script",cursive;font-weight:400;text-transform:none;font-stretch:normal;color:var(--t);font-size:1.25em;letter-spacing:0;margin-left:.08em}
+.scr-name{font-family:"Pinyon Script",cursive;text-align:center;font-size:clamp(40px,6vw,76px);color:var(--t);margin:0 0 -.25em;line-height:1}
+.blush{background:var(--blush)!important;color:#2b1d16}
+.blush h2,.blush h3{color:#3a1a14}.blush .scr{color:var(--burg)}
+.blush .lede,.blush li,.blush p{color:#4a3022!important}
+.blush .hook{color:var(--burg)!important}
+.blush .qf div{border-color:var(--burg)}.blush .qf b{color:var(--burg)}.blush .qf span{color:#6f5a48}
+.blush .facts h3{color:var(--burg)!important}.blush .facts li{border-color:rgba(92,26,42,.18)}.blush a{color:var(--burg)}
+.me img{border-radius:999px 999px 10px 10px!important;aspect-ratio:3/4!important;object-position:50% 25%!important;box-shadow:0 26px 50px rgba(60,20,25,.35)!important}
+.me::after{border-radius:999px 999px 10px 10px!important;border-color:var(--burg)!important}
+.dyk{background:var(--burg)}
+.dyk-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.dyk h2{color:#f4e4de;margin:0}.dyk .scr{color:#f0bcc0}
+.dyk-r{display:flex;gap:22px;align-items:center;border-left:1px solid rgba(244,228,222,.35);padding-left:28px}
+.dyk-r b{flex:none;font:900 clamp(56px,7vw,92px)/1 Archivo,sans-serif;font-stretch:125%;color:#f4e4de}
+.dyk-r p{margin:0;color:#f0d9d4}
+@media(max-width:760px){.dyk-in{grid-template-columns:1fr}.dyk-r{border:0;padding:0;flex-direction:column;align-items:flex-start}}
+.navtiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:26px}
+.navtiles a{position:relative;aspect-ratio:3/4;border-radius:999px 999px 10px 10px;overflow:hidden;display:grid;place-items:center;text-decoration:none;background:var(--img) center/cover,#2b1d16;transition:transform .35s}
+.navtiles a::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(92,26,42,.35),rgba(60,15,25,.78))}
+.navtiles a.sky{background:var(--burg)}
+.navtiles a span{position:relative;font:800 17px/1.1 Archivo,sans-serif;font-stretch:115%;text-transform:uppercase;color:#f4e4de;text-align:center;padding:0 10px}
+.navtiles a:hover,.navtiles a:focus-visible{transform:translateY(-6px);outline:none}
+@media(max-width:860px){.navtiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.navtiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* page-wide pink touches */
+.reflect{background:var(--burg)!important}
+.reflect h2{color:#f4e4de}.rgrid>div{border-top-color:#f0bcc0!important}.rgrid h3{color:#f0bcc0!important}
+.preflect{background:var(--burg)!important;border-left-color:#f0bcc0!important}.preflect h3{color:#f0bcc0!important}
+.back{background:var(--blush)!important}.back b{color:var(--burg)!important}
+.pi{background:var(--t)!important}.py{background:var(--burg)!important}
+.cute li{background:var(--cream)!important}
+.kpi{border-left-color:var(--rose)!important}
+.chip{background:var(--cream)}
+.cover{background:radial-gradient(900px 500px at 50% 45%,rgba(92,26,42,.55),transparent 70%),#0d0705!important}
+.phead{background:radial-gradient(900px 420px at 50% 30%,rgba(92,26,42,.5),transparent 70%),#0d0705!important}
+.acc[open]{border-color:rgba(224,163,168,.55)}
+</style>
+<style>
+.intro{background:radial-gradient(700px 500px at 75% 50%,rgba(92,26,42,.55),transparent 70%),#140c08;padding:clamp(36px,6vw,80px) max(5vw,16px)}
+.intro-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.nm{font:900 clamp(40px,5.2vw,68px)/1 Archivo,sans-serif;font-stretch:118%;text-transform:uppercase;letter-spacing:-.02em;color:#f4eadc;margin:4px 0 0}
+.scr-major{font-family:"Pinyon Script",cursive;font-size:clamp(34px,4vw,52px);color:var(--t);margin:2px 0 22px;line-height:1.1}
+.idl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 22px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.idl dt{font:600 11px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--t)}
+.idl dd{margin:3px 0 0;font-size:15px;color:#f4eadc}
+.intro-line{color:#e8dccb;font-size:17px;max-width:46ch}
+.intro-pic{margin:0;justify-self:end;width:100%;max-width:400px;position:relative}
+.intro-pic img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;border-radius:999px 999px 12px 12px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.intro-pic::after{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--t);border-radius:999px 999px 12px 12px;z-index:-1}
+.intro-pic{z-index:0}
+@media(max-width:760px){.intro-in{grid-template-columns:1fr}.intro-pic{justify-self:center;max-width:300px;order:-1}.idl{grid-template-columns:1fr 1fr}}
+.hero.blush .wrap{grid-template-columns:1fr!important}
+</style>
+<style>.tiles.lt div{background:#fff;border-color:#eedde2}.tiles.lt b{color:#5c1028}.tiles.lt i{color:#c2405f}.tiles.lt span{color:#7d5c66}</style>
+<style>
+.team{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:56px}
+.team-pic{margin:0;position:relative}
+.team-pic img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 70%;border-radius:999px 999px 14px 14px;box-shadow:0 26px 50px rgba(92,16,40,.25)}
+.team .scr{color:#c2405f}
+@media(max-width:820px){.team{grid-template-columns:1fr}.team-pic{max-width:420px}}
+</style>
+<style>
+.rbars{display:grid;gap:8px}
+.rb{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4em;gap:8px;align-items:center;font-size:13px;color:#2b1d16}
+.rb em{font-style:normal;text-align:right;white-space:nowrap;font-weight:600}
+.rt{position:relative;height:14px;border-left:0}
+.rt::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid #b69aa3}
+.rt i{position:absolute;top:0;height:100%;border-radius:3px}
+.rt i.neg{right:50%;background:#c2405f}
+.rt i.pos{left:50%;background:#2fa583}
+.rb.fin{margin-top:6px;padding-top:8px;border-top:1px dashed #cbb3ba;font-weight:700}
+</style>
+<style>.prob{background:var(--cream);color:#2b1d16;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}.prob b{font:800 15px Archivo,sans-serif;text-transform:uppercase;color:#5c1a2a}.prob span{font-size:14px;color:#5a4636}</style>
+<style>@media(min-width:861px){.ptiles{grid-template-columns:repeat(3,minmax(0,1fr))}}.rb span{white-space:nowrap}</style>
+<style>
+.amzg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:14px;margin:0 0 48px}
+.amzg figure{margin:0}.amzg img{width:100%;height:clamp(220px,28vw,380px);object-fit:cover;border-radius:999px 999px 10px 10px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.amzg .wide img{border-radius:10px}
+.amzg figcaption{text-align:center}
+@media(max-width:760px){.amzg{grid-template-columns:1fr 1fr}.amzg .wide{grid-column:1/-1;order:-1}}
+.ptile .ph.cov{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;padding:0;background:#222}
+.cov .cv-k{position:absolute;top:14px;left:14px;z-index:3;font:700 11px Montserrat,sans-serif;letter-spacing:.14em;color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:4px 10px;background:rgba(0,0,0,.15)}
+.cov .cv-art{position:absolute;inset:14% 10% 34% 10%;width:80%;height:52%}
+.cov .cv-n{position:absolute;left:18px;bottom:14px;right:18px;z-index:3;font:900 40px/1 Archivo,sans-serif;font-stretch:120%;color:#fff;text-align:left}
+.cov .cv-n small{display:block;font:500 12px Montserrat,sans-serif;letter-spacing:.02em;margin-top:5px;opacity:.85;text-transform:none}
+.cov .cv-n.sm{font-size:26px}
+.c504{background:radial-gradient(120% 90% at 80% 10%,#2b6f80,#0f2f3a)!important}
+.c402{background:radial-gradient(120% 90% at 80% 10%,#c46a4a,#5a2416)!important}
+.c535{background:radial-gradient(120% 90% at 80% 10%,#2f6b55,#0f2a21)!important}
+.c513{background:radial-gradient(120% 90% at 80% 10%,#3a5a8c,#14233d)!important}
+.c661{background:radial-gradient(90% 80% at 70% 40%,#2a2f12,#000)!important}
+.c412{background:radial-gradient(120% 90% at 80% 10%,#8a2a48,#3a0c1a)!important}
+.cv-shot{position:absolute;right:-8%;top:16%;width:86%;transform:perspective(700px) rotateY(-14deg) rotateX(4deg);box-shadow:0 20px 40px rgba(0,0,0,.5);border-radius:6px;overflow:hidden}
+.cv-shot img{border-radius:0;display:block;width:100%}
+.cv-phone{position:absolute;right:8%;top:10%;width:46%;aspect-ratio:1/1.1;border-radius:18px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.5);transform:rotate(6deg)}
+.cv-phone img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;border-radius:0}
+.cv-pp .pb{position:absolute;right:16%;top:6%;height:88%;width:auto;border-radius:0;filter:drop-shadow(0 16px 20px rgba(0,0,0,.6))}
+.cv-pp .p1{position:absolute;right:46%;bottom:30%;width:30%;border-radius:0;transform:rotate(-10deg)}
+.cv-pp .p2{position:absolute;right:2%;bottom:12%;width:26%;border-radius:0;transform:rotate(8deg)}
+.c661 .cv-n b{color:#b5d334;font-weight:900}
+.c661 .cv-n small{color:#cfd8a0}
+.ptile:hover .cv-shot,.ptile:hover .cv-phone{transform:none;transition:transform .5s}
+</style>
+<style>
+.ptile .ph.cov .cv-pp img{object-fit:contain;padding:0}
+.ptile .ph.cov .cv-pp .pb{height:90%;width:auto;right:14%;top:5%}
+.ptile .ph.cov .cv-pp .p1{width:34%;height:auto;right:44%;bottom:34%;top:auto}
+.ptile .ph.cov .cv-pp .p2{width:30%;height:auto;right:2%;bottom:16%;top:auto}
+.ptile .ph.cov .cv-shot{top:14%;width:80%;right:-6%}
+.ptile .ph.cov .cv-shot img{height:auto;object-fit:initial}
+.cov::after{content:"";position:absolute;left:0;right:0;bottom:0;height:48%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.55));z-index:2;pointer-events:none}
+</style>
+</body>
+</html>
